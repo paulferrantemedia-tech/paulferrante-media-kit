@@ -35,11 +35,11 @@ export const stats = {
 
   audience: {
     // --- Follower counts refreshed from the analytics screenshots (live, 2026-07-12). ---
-    totalFollowers: "68.0K",   // 52,700 + 13,495 + 1,800 = 67,995
+    totalFollowers: "68.0K",   // 52,700 + 13,489 + 1,800 = 67,989
     tiktok:         "52.7K",   // TikTok 52,700 followers
-    instagram:      "13.5K", // Instagram 13,495 followers
+    instagram:      "13.5K", // Instagram 13,489 followers
     youtube:        "1.8K",  // YouTube 1,800 subscribers
-    followersUpdated: "Nov 16",
+    followersUpdated: "Nov 23",
 
     // Combined, weighted across YT + IG + TikTok. Percentages.
     age: { "18-24": 14, "25-34": 39, "35-44": 29, "45-54": 12, "55+": 6 }, // jsx:5774 COMBINED_AGE
